@@ -13,6 +13,7 @@ Product management assignment by Aakanksha. **All companies, people and queries 
 | PRD | [docs/Nivametric_PRD.pdf](docs/Nivametric_PRD.pdf) |
 | UI and UX design | [All 12 screens as a PDF](design/Nivametric_UX_Design.pdf), [pictures](design/screens), [Claude Design link](https://claude.ai/artifact/7CRkQSCPiuMVvNX87TyPeN) |
 | AI workflow | [docs/Nivametric_AI_Workflow.pdf](docs/Nivametric_AI_Workflow.pdf) |
+| Demo video | [Full video, 5 min](https://aakanskha.github.io/Nivametric/video/full/), [app only, 2 min](https://aakanskha.github.io/Nivametric/video/) |
 | Source code | The files in this folder |
 
 ## Run it
